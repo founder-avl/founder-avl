@@ -5,7 +5,7 @@
 
 <p>
   <a href="https://edgerail.pages.dev" target="_blank">
-    <img src="https://img.shields.io/badge/AgentPay-Live_Rail-0066FF?style=for-the-badge&logo=cloudflare&logoColor=white" alt="AgentPay" />
+    <img src="https://img.shields.io/badge/AgentPay-Live_Rail-0066FF?style=for-the-badge&logo=dolar&logoColor=white" alt="AgentPay" />
   </a>
   <a href="https://getskylabs.pages.dev" target="_blank">
     <img src="https://img.shields.io/badge/SkyLabs-3D_Aerospace-6E40C9?style=for-the-badge&logo=rocket&logoColor=white" alt="SkyLabs" />
@@ -14,7 +14,7 @@
     <img src="https://img.shields.io/badge/ZipSend-Edge_Dispatch-00A86B?style=for-the-badge&logo=gmail&logoColor=white" alt="ZipSend" />
   </a>
   <a href="https://newhorizons-beyondhorizon.pages.dev" target="_blank">
-    <img src="https://img.shields.io/badge/New_Horizons-Ecosystem-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white" alt="New Horizons" />
+    <img src="https://img.shields.io/badge/New_Horizons-Ecosystem-FF5722?style=for-the-badge&logo=global&logoColor=white" alt="New Horizons" />
   </a>
 </p>
 
@@ -46,7 +46,7 @@
 
 | System | Architecture & Purpose | Live Endpoint |
 | :--- | :--- | :--- |
-| **AgentPay** | Edge financial nervous system for the machine economy. Enables AI-to-AI micro-transactions in ~50 ms with $0 protocol fees, atomic escrow sagas, idempotency keys, and 10-layer security on Cloudflare Workers + D1. 100+ MC0 tools and 30+ Agent financial features. [**Launch AgentPay →**](https://edgerail.pages.dev) |
+| **AgentPay** | Edge financial nervous system for the machine economy. Enables AI-to-AI micro-transactions in ~50 ms with $0 protocol fees, atomic escrow sagas, idempotency keys, and 10-layer security on Cloudflare Workers + D1. 100+ MC0 tools and 30+ Agent financial features. | [**Launch AgentPay →**](https://edgerail.pages.dev) |
 | **SkyLabs** | Browser-based 3D aerospace and space physics lab. Features real-time 3D rocket simulations (Delta-v, TWR, Reentry Heating), orbital mechanics, exoplanet studies, pixel maps, and aerospace calculators. | [**Launch SkyLabs →**](https://getskylabs.pages.dev) |
 | **ZipSend** | High-speed edge email dispatch and newsletter infrastructure for AVL. Uses Google OAuth bonding with zero password storage to send HTML/plain-text mail directly from Cloudflare Workers. | [**Launch ZipSend →**](https://zipsend.pages.dev) |
 | **New Horizons** | Foundational multi-portal web hub, AI integrated web tools, productivity tools and services ecosystem. | [**Explore Hub →**](https://newhorizons-beyondhorizon.pages.dev) |
