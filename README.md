@@ -1,5 +1,7 @@
 # Binul Nethaka
 
+> Note : Our projects are not in GitHub, they're in GitLab -> [AVL ground](https://gitlab.com/avl-group7640349)
+
 Builder from Sri Lanka. I design and ship systems that run at the edge — payments for AI agents, tools for makers, and small products that stay fast.
 
 **Think different. Ship real.**
